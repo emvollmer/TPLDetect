@@ -1,0 +1,45 @@
+# VCS
+.git
+.gitignore
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.venv/
+.venv*/
+venv/
+.env
+**/__pycache__/
+
+# Jupyter / IDE
+.ipynb_checkpoints/
+.vscode/
+.idea/
+
+# Caches
+.cache/
+pip-cache/
+*.log
+
+# Build / dist
+build/
+dist/
+
+# Data / outputs / models
+data/
+outputs/
+models/
+*.ckpt
+*.hdf5
+*.pt
+*.pth
+*.onnx
+*.tif
+*.tiff
+*.zip
+*.tar
+*.tar.gz
+*.7z

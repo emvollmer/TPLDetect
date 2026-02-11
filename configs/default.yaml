@@ -1,0 +1,22 @@
+paths:
+  images_dir: /data/images
+  output_dir: /data/outputs
+  network_path: /data/resources/DHS_network.shp
+  lod1_path: /data/resources/LOD1.shp
+  dtm_path: /data/resources/DTM.txt
+acquisition:
+  uav: "DJI_M600"
+  emissivity: None
+  atmospheric_temp_c: None
+  reflected_temp_c: None
+  ir_window_temp_c: None
+  ir_window_transmission: None
+  relative_humidity: None
+models:
+  taseg_dir: /models/TASeg/
+  tufseg_dir: /models/TUFSeg/
+  infer_threshold: 0.1
+run:
+  n_jobs: 4
+  log_level: INFO
+  skip_completed_steps: True
